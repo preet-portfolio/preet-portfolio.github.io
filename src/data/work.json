@@ -61,6 +61,18 @@
       ]
     },
     {
+      "id": "impractical-pythons",
+      "group": "projects",
+      "name": "Impractical Pythons",
+      "line": "A seaside pier of word games and secret codes, each stall running real Python in your browser. Inspired by Lee Vaughan’s Impractical Python Projects.",
+      "status": "Live on the web",
+      "kind": "Python puzzles and ciphers",
+      "links": [
+        { "label": "Open the pier", "href": "https://impractical-pythons.vercel.app/" },
+        { "label": "Source", "href": "https://github.com/preet-portfolio/impractical-pythons" }
+      ]
+    },
+    {
       "id": "tiny-python-toybox",
       "group": "projects",
       "name": "Tiny Python Toybox",
