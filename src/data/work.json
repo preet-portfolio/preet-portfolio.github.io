@@ -61,6 +61,20 @@
       ]
     },
     {
+      "id": "separate-eyes",
+      "group": "projects",
+      "name": "Separate Eyes",
+      "icon": "/separate-eyes-logo.svg",
+      "line": "Does an AI model need a separate part just for looking at pictures? A small test of a 2026 research paper, with tiny models trained on one laptop.",
+      "status": "Live on the web",
+      "kind": "Machine learning experiment",
+      "links": [
+        { "label": "See the results", "href": "https://separate-eyes.vercel.app/" },
+        { "label": "Read the report", "href": "https://github.com/preet-portfolio/separate-eyes/blob/main/REPORT.md" },
+        { "label": "Source", "href": "https://github.com/preet-portfolio/separate-eyes" }
+      ]
+    },
+    {
       "id": "impractical-pythons",
       "group": "projects",
       "name": "Impractical Pythons",
